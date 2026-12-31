@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.neysound.player'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.neysound.player'
+        minSdk 23
+        targetSdk 35
+        versionCode 131
+        versionName '1.3.1'
+    }
+}
